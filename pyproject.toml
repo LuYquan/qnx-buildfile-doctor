@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnx-buildfile-doctor"
+version = "0.1.0"
+description = "Static checker for QNX mkifs buildfiles (QNX 8.0)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Lu Yanquan" }]
+keywords = ["qnx", "mkifs", "buildfile", "linter", "static-analysis"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Build Tools",
+    "Topic :: System :: Operating System Kernels",
+]
+
+[project.scripts]
+buildfile-doctor = "buildfile_doctor.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/LuYquan/qnx-buildfile-doctor"
+Issues = "https://github.com/LuYquan/qnx-buildfile-doctor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
